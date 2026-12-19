@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/yezekai-lab"><code>@yezekai-lab</code></a> · 温州
   <br>
-  正在读大学，学着写程序。
+  大学新生。靠把一个具体问题做成能打开、能运行的程序来学。
 </p>
 
 <p align="center">
@@ -14,31 +14,77 @@
   <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
 </p>
 
-热爱编程，喜欢把一个具体问题做成能打开、能用的东西。现在主要写 Python，也在学 C 语言，并用 React 做过自己的个人页。
+现在主要写 Python，也在学 C，并用 React 做过自己的个人页。
 
 个人网站：[yezekai-lab.github.io/personal-card](https://yezekai-lab.github.io/personal-card/)
+
+下面三个仓库是我写的。除此之外的公开仓库，都是别人教程或资料的 fork，不是我的作品。
+
+## 自己的项目
+
+### [personal-card](https://github.com/yezekai-lab/personal-card)
+
+**问题。** 想有一个打开就能看的页面：我是谁、做过什么、怎么联系。这是我的第一个项目。
+
+**做了什么。** 一个多页面的个人网站，有首页、博客、项目、关于和联系。可以切换明暗主题，滚动和导航带进场动效。站内可以改文案，草稿留在自己的浏览器里。已经放在 GitHub Pages 上。
+
+**技术。** JavaScript，React，React Router，Vite，Framer Motion。
+
+**打开。** [yezekai-lab.github.io/personal-card](https://yezekai-lab.github.io/personal-card/)
+
+本地运行：
+
+```bash
+git clone https://github.com/yezekai-lab/personal-card.git
+cd personal-card
+npm ci
+npm run dev
+```
+
+### [skyblitz_beta](https://github.com/yezekai-lab/skyblitz_beta)
+
+**问题。** 教材《Python 编程：从入门到实践》里的外星人入侵，打完一波还是原来的难度。我想让一局自己变强：分数到了就停下来选升级，相关升级拿满后再出现进化。现在还是 beta。
+
+**做了什么。** 用 pygame 写的射击游戏。外星人分三种，分值 50、100、200，看颜色就能分出先打谁。累计分到 400、1200、2400、4000 这样的节点会暂停，三张升级卡里选一张。升级能叠，有上限，越稀有越少见：多发、穿透、自动射击、加命、护盾、范围爆炸、舰队减速、移速、弹速、弹匣。两条相关升级都满级后，会多出一张进化卡，例如弹幕更密且更快、爆炸更大并送一层护盾，或者飞船更快、外星舰队更慢。键盘就能玩，也支持手柄。飞船和外星人都是代码画的，拿到多发、穿透或护盾时，飞船外观会跟着变。卡面文字是英文。最高分记在本机。
+
+**技术。** Python 3.10 及以上，pygame 2.6。
+
+**运行。**
+
+```bash
+git clone https://github.com/yezekai-lab/skyblitz_beta.git
+cd skyblitz_beta
+python -m pip install -r requirements.txt
+python alien_invasion.py
+```
+
+Windows 上如果 `python` 打不开，用 `py alien_invasion.py`。想先看逻辑是否还在，可以跑 `python selftest.py`，全程不弹窗口。
+
+### [course-material-finder](https://github.com/yezekai-lab/course-material-finder)
+
+**问题。** 查一门课时，课件、教材、视频和论文散在各处。有的页面能直接读，有的要登录或付费。希望搜一次就能分清：哪条已经拿到正文，哪条只是入口。
+
+**做了什么。** 输入课名，默认同时查 18 个公开来源，包括国家高等教育智慧教育平台、B 站、MIT 开放课程、OpenStax、arXiv、OpenAlex、百度、必应和 GitHub。能打开的页面会抽出一段正文；中国大学 MOOC、知网、百度文库这类登录或付费站点只给带关键词的检索链接，并标明这是链接。结果可以导出 Markdown、JSON、CSV 和 HTML。除了命令行，还有一个本机网页：一个输入框、每个来源的进度，以及导出。Windows 上双击「一键启动」即可。
+
+**技术。** Python，依赖是 requests。网页是原生 HTML、CSS 和 JavaScript，由本机的 Python 服务打开。
+
+**运行。**
+
+```bash
+git clone https://github.com/yezekai-lab/course-material-finder.git
+cd course-material-finder
+python -m pip install -r requirements.txt
+python find.py "高等数学 期末复习"
+python serve.py
+```
+
+`python serve.py` 会在本机打开页面，默认地址是 `http://127.0.0.1:8765`。Windows 也可以双击 `一键启动.cmd`：它会寻找 Python，缺 `requests` 时自动安装，然后打开浏览器。
 
 ## 在学
 
 - **Python**：写小工具，也写游戏
-- **C / C++**：从指针和内存这些基础学起
+- **C**：从指针和内存这些基础学起
 - **前端**：React、Vite，页面放在 GitHub Pages
-
-## 自己的项目
-
-下面三个仓库是我写的。除此之外的公开仓库，都是别人教程或资料的 fork，不是我的作品。
-
-### [personal-card](https://github.com/yezekai-lab/personal-card)
-
-我的第一个项目，一个个人页面。用 React 和 Vite 写的，部署在 [yezekai-lab.github.io/personal-card](https://yezekai-lab.github.io/personal-card/)。
-
-### [skyblitz_beta](https://github.com/yezekai-lab/skyblitz_beta)
-
-用 Python 和 pygame 写的射击游戏，玩法来自《Python 编程：从入门到实践》里的外星人入侵。主线之外自己加了局内三选一升级和进化树。现在还是 beta。
-
-### [course-material-finder](https://github.com/yezekai-lab/course-material-finder)
-
-课程资料获取助手。输入一门课，用 Python 向多个公开来源检索：能抓到正文的抓下来，抓不到的只给直达链接，并标明每条是哪一种。带本地网页，在 Windows 上可以一键启动。
 
 ## GitHub
 
